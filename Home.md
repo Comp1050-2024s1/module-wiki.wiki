@@ -1,4 +1,13 @@
-Welcome to the module wiki wiki!
+# Module Exam Handouts
+Students are invited to contribute this wiki. It contains for each of the three module exams a wiki page as a markdown file.
 
-# H1
-## H2
+* We will print the first 2 pages of each page print them on paper.
+* The printed pages will be handed out at the respective module exam.
+* We will use the version a day before the module exam, or in the case of the third module exam, the version at the end of week 13.
+* You cannot print them out yourself, to take to the exam. You can only bring a pen or pencil.
+* If these pages are empty we will hand out empty pages.
+
+The pages in this wiki are:
+
+
+Of course, the normal rules for editing public documents at a university apply. We reserve the right to edit the document if it contains offensive or unsuitable content.
