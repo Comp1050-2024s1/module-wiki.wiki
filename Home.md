@@ -8,9 +8,9 @@ Students are invited to contribute this wiki. It contains for each of the three 
 * If these pages are empty we will hand out empty pages.
 
 The pages in this wiki are:
-* [Module Exam 1 Handout](../Module-Exam-1-Handout)
-* [Module Exam 2 Handout](../Module-Exam-2-Handout)
-* [Module Exam 3 Handout](../Module-Exam-3-Handout)
+* [Module Exam 1 Handout](../wiki/Module-Exam-1-Handout)
+* [Module Exam 2 Handout](Module-Exam-2-Handout)
+* [Module Exam 3 Handout](Module-Exam-3-Handout)
 
 
 Of course, the normal rules for editing public documents at a university apply. We reserve the right to edit the document if it contains offensive or unsuitable content.
