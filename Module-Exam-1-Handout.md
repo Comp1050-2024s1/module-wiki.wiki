@@ -1,7 +1,7 @@
 Ubar after this?
 
-**SDLC:** Software Development Life Cycle Definition: Series of changes from beginning to end.  
-**SDLC** Methodologies: Well-structured phases for high-quality, well-tested software.  
+**Software Development Life Cycle** Definition: Series of changes from beginning to end.  
+**SDLC Methodologies: Well-structured phases for high-quality, well-tested software.  
 **SDLC Stages:** 7 phases from planning to maintenance: Planning, Feasibility/Requirements Analysis, Design/Prototyping, Development, Testing, Implementation/Integration, Operations/Maintenance  
 **Process Model:** Reference set of best practices for process improvement and assessment. Defines characteristics, not the process  
 **Process:** A sequence of steps performed for a given purpose. Activities to develop, maintain, and deliver software solution  
