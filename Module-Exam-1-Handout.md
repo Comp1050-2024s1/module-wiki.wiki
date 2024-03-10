@@ -1,6 +1,6 @@
 Ubar after this?
 
-* SDLC: Software Development Life Cycle
+**SDLC:** Software Development Life Cycle
 Definition: Series of changes from beginning to end.
 * SDLC Methodologies: Well-structured phases for high-quality, well-tested software.
 * SDLC Stages: 7 phases from planning to maintenance: Planning, Feasibility/Requirements Analysis, Design/Prototyping, Development, Testing, Implementation/Integration, Operations/Maintenance
