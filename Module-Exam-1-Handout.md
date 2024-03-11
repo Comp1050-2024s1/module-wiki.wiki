@@ -1,4 +1,8 @@
-Ubar after this?
+ULO1: Work with version control, configuration management, unit/regression testing, issue tracking, and debugging tools.
+ULO2: Create a project plan.
+ULO3: Create and analyse design models.
+ULO4: Make engineering tradeoffs.
+ULO5: Demonstrate an understanding of software engineering culture and form camaraderie.
 
 **Software Development Life Cycle** Definition: Series of changes from beginning to end.  
 **SDLC Methodologies:** Well-structured phases for high-quality, well-tested software.  
