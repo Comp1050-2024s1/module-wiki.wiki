@@ -24,6 +24,11 @@ USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
 
 Acceptance criteria: Given .... When ..... Then ....
 
+
+A software repository: a central place to keep resources that users can pull from when necessary 
+
+GIT: open-source software is used for tracking project changes and revisions across different teams.  
+
 Students are invited to edit this page. You can add whatever you think is relevant for the exam. You can remove whatever is irrelevant.
 Please remember that this is a shared resource for all students. Not just for yourself. Edit responsibly.
 
