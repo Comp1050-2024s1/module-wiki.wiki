@@ -24,6 +24,21 @@ USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
 
 Acceptance criteria: Given .... When ..... Then ....
 
+USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
+
+Acceptance criteria: Given .... When ..... Then ....
+
+Functional requirements (What the system does) Non functional requirements (How the system does it)
+
+THEME = Set of related epics that have something in common
+
+EPIC = Placeholder for larger requirements, is usually broken down into smaller user stories
+
+USER STORY = Vertical slice of functionality, can be completed in one sprint (using the format states earlier)
+
+
+DEFINITION OF DONE: Establishes the criteria the user stories must meet
+
 A software repository: a central place to keep resources that users can pull from when necessary 
 
 GIT: open-source software is used for tracking project changes and revisions across different teams.  
