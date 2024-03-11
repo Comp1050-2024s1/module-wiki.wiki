@@ -21,6 +21,7 @@ Coupling
 7 stages of SDLC: Planning, Feasibility, Prototyping, Software testing, implementation, Maintenance.
 
 USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
+
 Acceptance criteria: Given .... When ..... Then ....
 
 Students are invited to edit this page. You can add whatever you think is relevant for the exam. You can remove whatever is irrelevant.
