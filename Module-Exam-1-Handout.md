@@ -33,3 +33,5 @@ DEFINITION OF DONE: Establishes the criteria the user stories must meet
 A software repository: a central place to keep resources that users can pull from when necessary 
 
 GIT: open-source software is used for tracking project changes and revisions across different teams.  
+
+The behaviours of software engineers; Working iteratively, Employing fast, high quality, feedback, Working incrementally, Being experimental, Being empirical 
