@@ -12,6 +12,21 @@ ULO5: Demonstrate an understanding of software engineering culture and form cama
 **Models other than Agile** Waterfall Model, Prototyping, Iterative, RAD (Rapid Application Development), V Model.  
 ***Agile Model*** "Go for gold everyone else"
 
+There are also concepts to manage the complexity of software (Core Ideas); 
+
+ 
+ 
+
+Modularity 
+
+Cohesion 
+
+Separation of concerns 
+
+Information hiding/abstraction 
+
+Coupling 
+
 
 
 Students are invited to edit this page. You can add whatever you think is relevant for the exam. You can remove whatever is irrelevant.
