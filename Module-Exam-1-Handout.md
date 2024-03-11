@@ -20,9 +20,6 @@ There are also concepts to manage the complexity of software (Core Ideas);
 * Information hiding/abstraction 
 * Coupling 
 
-USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
-
-Acceptance criteria: Given .... When ..... Then ....
 
 USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
 
