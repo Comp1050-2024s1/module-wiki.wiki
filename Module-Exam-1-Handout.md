@@ -13,14 +13,8 @@
 * Models other than Agile Waterfall Model, Prototyping, Iterative, RAD (Rapid Application Development), V Model.
 * Agile Model "Go for gold everyone else"
 
-There are also concepts to manage the complexity of software (Core Ideas); 
-
-* Modularity 
-* Cohesion 
-* Separation of concerns 
-* Information hiding/abstraction 
-* Coupling 
-
+There are also concepts to manage the complexity of software (Core Ideas);
+Modularity, Cohesion, Separation of concerns, Information, hiding/abstraction, Coupling 
 
 USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
 
