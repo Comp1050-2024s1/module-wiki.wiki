@@ -4,14 +4,6 @@ ULO3: Create and analyse design models.
 ULO4: Make engineering tradeoffs.
 ULO5: Demonstrate an understanding of software engineering culture and form camaraderie.
 
-**Software Development Life Cycle** Definition: Series of changes from beginning to end.  
-**SDLC Methodologies:** Well-structured phases for high-quality, well-tested software.  
-**SDLC Stages:** 7 phases from planning to maintenance: Planning, Feasibility/Requirements Analysis, Design/Prototyping, Development, Testing, Implementation/Integration, Operations/Maintenance  
-**Process Model:** Reference set of best practices for process improvement and assessment. Defines characteristics, not the process  
-**Process:** A sequence of steps performed for a given purpose. Activities to develop, maintain, and deliver software solution  
-**Models other than Agile** Waterfall Model, Prototyping, Iterative, RAD (Rapid Application Development), V Model.  
-***Agile Model*** "Go for gold everyone else"
-
 There are also concepts to manage the complexity of software (Core Ideas); 
 
  
