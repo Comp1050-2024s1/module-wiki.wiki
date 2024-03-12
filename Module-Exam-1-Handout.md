@@ -4,12 +4,12 @@
  ULO4: Make engineering tradeoffs.
  ULO5: Demonstrate an understanding of software engineering culture and form camaraderie.
 
-* Software Development Life Cycle Definition: Series of changes from beginning to end.
-* SDLC Methodologies: Well-structured phases for high-quality, well-tested software.
-* SDLC Stages: 7 phases from planning to maintenance: Planning, Feasibility/Requirements Analysis, Design/Prototyping, Development, Testing, 
+* **Software Development Life Cycle Definition:** Series of changes from beginning to end.
+* **SDLC Methodologies:** Well-structured phases for high-quality, well-tested software.
+* **SDLC Stages:** 7 phases from planning to maintenance: Planning, Feasibility/Requirements Analysis, Design/Prototyping, Development, Testing, 
   Implementation/Integration, Operations/Maintenance.
-* Process Model: Reference set of best practices for process improvement and assessment. Defines characteristics, not the process
-* Process: A sequence of steps performed for a given purpose. Activities to develop, maintain, and deliver software solution
+* **Process Model:** Reference set of best practices for process improvement and assessment. Defines characteristics, not the process
+* **Process:** A sequence of steps performed for a given purpose. Activities to develop, maintain, and deliver software solution
 * Models other than Agile Waterfall Model, Prototyping, Iterative, RAD (Rapid Application Development), V Model.
 * Agile Model "Go for gold everyone else"
 
@@ -22,9 +22,9 @@ Modularity, Cohesion, Separation of concerns, Information hiding/abstraction, Co
 - Coupling: software should be able to work together without conflict.
 
 
-USER STORY: As a .... (description of user) I want to .... (goal/functionality) So that .... (benefit)
+**USER STORY:** As a .... (description of user) I want to .... (goal/functionality) So that .... (benefit)
 
-Acceptance criteria: Given .... (How things begin) When ..... (Action taken) Then .... (Outcome of taking action)
+**Acceptance criteria:** Given .... (How things begin) When ..... (Action taken) Then .... (Outcome of taking action)
 
 Functional requirements (What the system does) Non functional requirements (How the system does it)
 
@@ -38,11 +38,11 @@ DEFINITION OF DONE: Establishes the criteria the user stories must meet
 
 A software repository: a central place to keep resources that users can pull from when necessary 
 
-GIT: open-source software is used for tracking project changes and revisions across different teams.  
+**GIT:** open-source software is used for tracking project changes and revisions across different teams.  
 
 The behaviours of software engineers; Working iteratively, Employing fast, high quality, feedback, Working incrementally, Being experimental, Being empirical
 
-Waterfall model: phases that cascade from one another.
+**Waterfall model:** phases that cascade from one another.
 - Requirement analysis: determine the needs and expectations of a new product. Establish deadlines and guidelines.
 - System design: define the system to satisfy the requirements of the user.
 - Implementation: build the system using code to develop the required specifications identified in the earlier phases.
@@ -50,7 +50,7 @@ Waterfall model: phases that cascade from one another.
 - Deployment: the system is deemed fully functional and is deployed.
 - Maintenance: ensuring that the quality of the system continues to meet the expectations of the user.
 
-Agile Method Origin: In a Snowbird resort in Utah, the "LightWeight Methods Conference" was conducted in February 2001. A manifesto for the Agile method (known as the Manifesto for Agile Software Development) was constructed to boost efficiency in software development. 4 core values were created:
+**Agile Method Origin:** In a Snowbird resort in Utah, the "LightWeight Methods Conference" was conducted in February 2001. A manifesto for the Agile method (known as the Manifesto for Agile Software Development) was constructed to boost efficiency in software development. 4 core values were created:
 - Individuals and Interactions over Processes and Tools
 - Working Software over Comprehensive Documentation
 - Customer Collaboration over Contract Negotiation
