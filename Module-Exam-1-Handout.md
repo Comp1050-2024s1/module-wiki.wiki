@@ -22,9 +22,9 @@ Modularity, Cohesion, Separation of concerns, Information hiding/abstraction, Co
 - Coupling: software should be able to work together without conflict.
 
 
-USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
+USER STORY: As a .... (description of user) I want to .... (goal/functionality) So that .... (benefit)
 
-Acceptance criteria: Given .... When ..... Then ....
+Acceptance criteria: Given .... (How things begin) When ..... (Action taken) Then .... (Outcome of taking action)
 
 Functional requirements (What the system does) Non functional requirements (How the system does it)
 
