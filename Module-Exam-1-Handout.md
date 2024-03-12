@@ -50,8 +50,7 @@ Waterfall model: phases that cascade from one another.
 - Deployment: the system is deemed fully functional and is deployed.
 - Maintenance: ensuring that the quality of the system continues to meet the expectations of the user.
 
-Agile Method Origin
-In a Snowbird resort in Utah, the "LightWeight Methods Conference" was conducted in February 2001. A manifesto for the Agile method (known as the Manifesto for Agile Software Development) was constructed to boost efficiency in software development. 4 core values were created:
+Agile Method Origin: In a Snowbird resort in Utah, the "LightWeight Methods Conference" was conducted in February 2001. A manifesto for the Agile method (known as the Manifesto for Agile Software Development) was constructed to boost efficiency in software development. 4 core values were created:
 - Individuals and Interactions over Processes and Tools
 - Working Software over Comprehensive Documentation
 - Customer Collaboration over Contract Negotiation
