@@ -14,7 +14,13 @@
 * Agile Model "Go for gold everyone else"
 
 There are also concepts to manage the complexity of software (Core Ideas);
-Modularity, Cohesion, Separation of concerns, Information, hiding/abstraction, Coupling 
+Modularity, Cohesion, Separation of concerns, Information hiding/abstraction, Coupling 
+- Modularity: Software should be constructed efficiently with strength.
+- Cohesion: A microphone should act like a microphone. A mouse should act like a mouse. There should not be confusion.
+- Separation of concerns: It should be ethically constructed.
+- Information hiding/abstraction: The user does not need to know how the software works. The software needs to work efficiently.
+- Coupling: software should be able to work together without conflict.
+
 
 USER STORY: As a .... <role> I want to .... <goal> So that <benefit>
 
