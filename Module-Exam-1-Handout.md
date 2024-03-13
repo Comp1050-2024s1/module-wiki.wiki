@@ -11,8 +11,6 @@
 * **Process Model:** Reference set of best practices for process improvement and assessment. Defines characteristics, not the process
 * **Process:** A sequence of steps performed for a given purpose. Activities to develop, maintain, and deliver software solution
 * Models other than Agile Waterfall Model, Prototyping, Iterative, RAD (Rapid Application Development), V Model.
-* Agile Model "Go for gold everyone else"
-
 There are also concepts to manage the complexity of software (Core Ideas);
 Modularity, Cohesion, Separation of concerns, Information hiding/abstraction, Coupling 
 - Modularity: Software should be constructed efficiently with strength.
