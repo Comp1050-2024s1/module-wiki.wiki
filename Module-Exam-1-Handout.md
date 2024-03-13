@@ -47,3 +47,5 @@ The behaviours of software engineers; Working iteratively, Employing fast, high 
 - Working Software over Comprehensive Documentation
 - Customer Collaboration over Contract Negotiation
 - Responding to Change over Following a Plan
+
+**7 Stages of the Software Development Life Cycle:** Planning, Feasibility or Requirements of Analysis, Design and Prototyping, Software Development, Software Testing, Implementation and Integration, Operations and Maintenance 
