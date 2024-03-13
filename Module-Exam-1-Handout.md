@@ -13,22 +13,22 @@
 * Models other than Agile Waterfall Model, Prototyping, Iterative, RAD (Rapid Application Development), V Model.
 There are also concepts to manage the complexity of software (Core Ideas);
 Modularity, Cohesion, Separation of concerns, Information hiding/abstraction, Coupling 
-- Modularity: Software should be constructed efficiently with strength.
-- Cohesion: A microphone should act like a microphone. A mouse should act like a mouse. There should not be confusion.
-- Separation of concerns: It should be ethically constructed.
-- Information hiding/abstraction: The user does not need to know how the software works. The software needs to work efficiently.
-- Coupling: software should be able to work together without conflict.
+- **Modularity:** Software should be constructed efficiently with strength.
+- **Cohesion:** A microphone should act like a microphone. A mouse should act like a mouse. There should not be confusion.
+- **Separation of concerns:** It should be ethically constructed.
+- **Information hiding/abstraction:** The user does not need to know how the software works. The software needs to work efficiently.
+- **Coupling:** software should be able to work together without conflict.
 
 **User story:** As a .... (description of user) I want to .... (goal/functionality) So that .... (benefit)
 **Acceptance criteria:** Given .... (How things begin) When ..... (Action taken) Then .... (Outcome of taking action)
-**Functional requirements** (What the system does), **Non functional requirements** (How the system does it)
-THEME = Set of related epics that have something in common
+**Functional requirements:** (What the system does), **Non functional requirements** (How the system does it)
+**THEME:** Set of related epics that have something in common
 
 **Epic**: Placeholder for larger requirements, is usually broken down into smaller user stories
-USER STORY: Vertical slice of functionality, can be completed in one sprint (using the format states earlier)
-DEFINITION OF DONE: Establishes the criteria the user stories must meet
+**USER STORY:** Vertical slice of functionality, can be completed in one sprint (using the format states earlier)
+**DEFINITION OF DONE:** Establishes the criteria the user stories must meet
 
-A software repository: a central place to keep resources that users can pull from when necessary 
+**A software repository:** a central place to keep resources that users can pull from when necessary 
 
 **Git:** open-source software is used for tracking project changes and revisions across different teams.  
 
