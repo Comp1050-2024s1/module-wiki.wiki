@@ -1,0 +1,1 @@
+The Agile methodology is a project management approach that involves breaking the project into phases and emphasizes continuous collaboration and improvement
