@@ -5,7 +5,7 @@
 **ULO4:** Make engineering tradeoffs.
 **ULO5:** Demonstrate an understanding of software engineering culture and form camaraderie.
 * **Software Development Life Cycle Definition:** Series of changes from beginning to end.
-* **SDLC Methodologies:** Well-structured phases for high-quality, well-tested software.
+* **SDLC Methodologies:** Well-structured phases for high-quality, well-tested software. (examples = the models)
 * **SDLC Stages:** 7 phases from planning to maintenance: Planning, Feasibility/Requirements Analysis, Design/Prototyping, Development, Testing, 
   Implementation/Integration, Operations/Maintenance.
 * **Process Model:** Reference set of best practices for process improvement and assessment. Defines characteristics, not the process
