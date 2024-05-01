@@ -32,8 +32,8 @@
 - Consider desired and unusual behaviours: Boundary cases, special values (zero), unusual order of interactions, varying constants, different array sizes, and thorough code execution.
 - Identify small glitches alongside obvious errors.
 
-- **Black Box Testing:** Unknown internal structure; tests based on requirements using common scenarios and failures.
-- **White Box Testing:** Known internal structure; includes all black box strategies plus testing specific components and known failure modes.
+**Black Box Testing:** Unknown internal structure; tests based on requirements using common scenarios and failures.
+**White Box Testing:** Known internal structure; includes all black box strategies plus testing specific components and known failure modes.
 
 ### Testing: Common Process & Test Case Format
 - **Test Case Components:**
