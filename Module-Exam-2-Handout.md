@@ -8,13 +8,10 @@ Git: a distributed VCS; a storage location for software packages (a repo). Think
 Hand tracing (manually looking through the code line by line). Using print statements and/or drawing to-be-removed assets to reveal the code's behaviour. Using a debugger, such as AI.
 
 ### What makes good code?
-* Working and structured code with a modular design.
-* Tasteful names that make logical sense.
-* Good use of comments.
-* Produces the desired outcome.
+Working and structured code with a modular design. Tasteful names that make logical sense. Good use of comments. Produces the desired outcome.
 
 ### Types of Code Review:
-* **Peer Review:** Code marked for review, reviewed by a peer, feedback shared, author revises, final approval. **Code Walkthrough:** Author preps and presents code to team, discussed line-by-line, team feedback leads to revisions, approval process repeats. **Pair Programming:** Two developers code collaboratively as driver and navigator, regular role swaps, team tests and reviews the final code.
+**Peer Review:** Code marked for review, reviewed by a peer, feedback shared, author revises, final approval. **Code Walkthrough:** Author preps and presents code to team, discussed line-by-line, team feedback leads to revisions, approval process repeats. **Pair Programming:** Two developers code collaboratively as driver and navigator, regular role swaps, team tests and reviews the final code.
 
 ### Review Support Resources: (All of these can be used in any type or review)
 **Checklists:** Guidelines on code quality, documentation, and correctness. **Test Results:** Information from previous or automated tests. **Automated Code Analysis:** Identifies potential software quality issues using tools. **Metrics:** Measures of code quality to pinpoint potential weaknesses.
@@ -23,14 +20,10 @@ Hand tracing (manually looking through the code line by line). Using print state
 “Software testing is the process of analysing a software item to detect the difference between existing and required conditions (that is, bugs) and to evaluate the features of the software item.”
 
 ### Testing Technology: Verification and Validation
-- Commonly uses the V-model, applicable across various SDLC models.
-- Tests derive from requirements at different stages, with testing at each level.
+Commonly uses the V-model, applicable across various SDLC models. Tests derive from requirements at different stages, with testing at each level.
 
 ### Testing Terminology: Testing Levels
-- **Unit Testing:** Isolates and tests individual functions or methods.
-- **Integration Testing:** Verifies that individual modules, which function correctly in isolation, do not malfunction when combined into larger subsystems.
-- **System Testing:** Ensures all functional and non-functional requirements are met.
-- **Acceptance Testing:** Checks if the system meets customer expectations.
+**Unit Testing:** Isolates and tests individual functions or methods. **Integration Testing:** Verifies that individual modules, which function correctly in isolation, do not malfunction when combined into larger subsystems. **System Testing:** Ensures all functional and non-functional requirements are met. **Acceptance Testing:** Checks if the system meets customer expectations.
 
 ### Testing Terminology: Artefacts
 - **Test Vector:** Inputs values and parameters used during testing.
