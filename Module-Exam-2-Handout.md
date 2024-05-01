@@ -8,6 +8,8 @@
 **Review Support Resources: (All of these can be used in any type or review)**
 **Checklists:** Guidelines on code quality, documentation, and correctness. **Test Results:** Information from previous or automated tests. **Automated Code Analysis:** Identifies potential software quality issues using tools. **Metrics:** Measures of code quality to pinpoint potential weaknesses.
 
+**Coding Guidelines:** In terms of naming, they include using meaningful names, that stick to a naming scheme (camalCase, SNAKE_CASE), and avoid single or double letter names. Good indentations, spacing and brackets. This improves readability. Using informative comments. Following industry practices (keeping code comprehensible and understandable). Reduce bugs, increase safety, avoid dependence on the compiler.
+
 **Testing: IEEE Definition:** “Software testing is the process of analysing a software item to detect the difference between existing and required conditions (that is, bugs) and to evaluate the features of the software item.”
 
 **Testing Technology: Verification and Validation:** Commonly uses the V-model, applicable across various SDLC models. Tests derive from requirements at different stages, with testing at each level.
