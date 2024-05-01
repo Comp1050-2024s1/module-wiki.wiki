@@ -50,8 +50,6 @@
 **Refactoring** Fowler's def: A change was made to the internal structure of the software to make it easier to understand and cheaper to modify without changing its observable behaviour. 
   Beck def: A change to the system that leaves its behaviour unchanged, but enhances some nonfunctional qualities- simplicity, flexibility, understandability, and performance. 
 
-**Box And Line** Box represents a component and a line represents an interaction, dependency or relation. 
-
 **Fowler's Two Hats** Adding functions: add new capabilities, add new tests, and get the test working. Refactoring: does not add new features, does not add tests, or restructure code. 
 
 **TDD Cycle** Write a failing test, write minimum code, run all tests, and refactor the code.
