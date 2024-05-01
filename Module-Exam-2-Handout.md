@@ -39,7 +39,7 @@
 
 **Test Selection:** **Equivalence Class Partition (ECP):** When all possible inputs are partitioned into equivalence classes (a small number of representative test cases are selected for each class). **Boundary Value Analysis:** Focuses on the conditions at the boundaries of each of the equivalence classes. **Fuzz Testing:** Uses random or invalid inputs to test programs. Used to find subtle bugs.
 
-**Regression Testing** ensures that recent alterations haven't caused unexpected issues or disruptions in the existing software functionality.
+**Regression Testing** ensures that recent alterations haven't caused unexpected issues or disruptions in the existing software functionality. Like integration tests and functional tests. 
 
 **Unit Testing (Testability):** To avoid making a "big ball of mud," make clear requirements. separation of concerns, modularity.
 
