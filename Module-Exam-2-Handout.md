@@ -41,4 +41,4 @@
 
 **Regression Testing** ensures that recent alterations haven't caused unexpected issues or disruptions in the existing software functionality.
 
-**Unit Testing:** To avoid making a "big ball of mud," make clear requirements. separation of concerns, modularity.
+**Unit Testing (Testability):** To avoid making a "big ball of mud," make clear requirements. separation of concerns, modularity.
