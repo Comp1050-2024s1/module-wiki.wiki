@@ -7,7 +7,9 @@
 **What makes good code?:** Working and structured code with a modular design. Tasteful names that make logical sense. Good use of comments. Produces the desired outcome.
 
 ### Types of Code Review:
-**Peer Review:** Code marked for review, reviewed by a peer, feedback shared, author revises, final approval. **Code Walkthrough:** Author preps and presents code to team, discussed line-by-line, team feedback leads to revisions, approval process repeats. **Pair Programming:** Two developers code collaboratively as driver and navigator, regular role swaps, team tests and reviews the final code.
+**Peer Review:** Code marked for review, reviewed by a peer, feedback shared, author revises, final approval. 
+**Code Walkthrough:** Author preps and presents code to team, discussed line-by-line, team feedback leads to revisions, approval process repeats. 
+**Pair Programming:** Two developers code collaboratively as driver and navigator, regular role swaps, team tests and reviews the final code.
 
 ### Review Support Resources: (All of these can be used in any type or review)
 **Checklists:** Guidelines on code quality, documentation, and correctness. **Test Results:** Information from previous or automated tests. **Automated Code Analysis:** Identifies potential software quality issues using tools. **Metrics:** Measures of code quality to pinpoint potential weaknesses.
