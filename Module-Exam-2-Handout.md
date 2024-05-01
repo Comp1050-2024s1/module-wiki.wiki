@@ -14,11 +14,9 @@
 ### Review Support Resources: (All of these can be used in any type or review)
 **Checklists:** Guidelines on code quality, documentation, and correctness. **Test Results:** Information from previous or automated tests. **Automated Code Analysis:** Identifies potential software quality issues using tools. **Metrics:** Measures of code quality to pinpoint potential weaknesses.
 
-### Testing: IEEE Definition
-“Software testing is the process of analysing a software item to detect the difference between existing and required conditions (that is, bugs) and to evaluate the features of the software item.”
+**Testing: IEEE Definition:** “Software testing is the process of analysing a software item to detect the difference between existing and required conditions (that is, bugs) and to evaluate the features of the software item.”
 
-### Testing Technology: Verification and Validation
-Commonly uses the V-model, applicable across various SDLC models. Tests derive from requirements at different stages, with testing at each level.
+**Testing Technology: Verification and Validation:** Commonly uses the V-model, applicable across various SDLC models. Tests derive from requirements at different stages, with testing at each level.
 
 ### Testing Terminology: Testing Levels
 **Unit Testing:** Isolates and tests individual functions or methods. **Integration Testing:** Verifies that individual modules, which function correctly in isolation, do not malfunction when combined into larger subsystems. **System Testing:** Ensures all functional and non-functional requirements are met. **Acceptance Testing:** Checks if the system meets customer expectations.
@@ -34,7 +32,6 @@ Commonly uses the V-model, applicable across various SDLC models. Tests derive f
 - Consider desired and unusual behaviours: Boundary cases, special values (zero), unusual order of interactions, varying constants, different array sizes, and thorough code execution.
 - Identify small glitches alongside obvious errors.
 
-### Testing Strategies: White Box vs. Black Box
 - **Black Box Testing:** Unknown internal structure; tests based on requirements using common scenarios and failures.
 - **White Box Testing:** Known internal structure; includes all black box strategies plus testing specific components and known failure modes.
 
