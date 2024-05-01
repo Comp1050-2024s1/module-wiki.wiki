@@ -42,3 +42,12 @@
 **Regression Testing** ensures that recent alterations haven't caused unexpected issues or disruptions in the existing software functionality.
 
 **Unit Testing (Testability):** To avoid making a "big ball of mud," make clear requirements. separation of concerns, modularity.
+
+**Cyclomatic Complexity** Based on a control-flow graph to determine how complex code is.
+
+**Coverage** How well the test suit covers the system. It's common to measure the percentage of code executed by tests: statement, branching. Coverage ranges from 70-90% for unit tests and 30-50% for system tests. 
+
+**Refactoring** Fowler's def: A change was made to the internal structure of the software to make it easier to understand and cheaper to modify without changing its observable behaviour. 
+Beck def:A change to the system that leaves its behaviour unchanged, but enhances some nonfunctional qualities- simplicity, flexibility, understandability, and performance. 
+
+
