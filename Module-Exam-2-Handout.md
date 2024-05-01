@@ -18,3 +18,9 @@
 * Tasteful names that make logical sense.
 * Good use of comments.
 * Produces the desired outcome.
+
+**Types of Code Review:**
+
+* **Peer Review:** Code marked for review, reviewed by a peer, feedback shared, author revises, final approval.
+* **Code Walkthrough:** Author preps and presents code to team, discussed line-by-line, team feedback leads to revisions, approval process repeats.
+* **Pair Programming:** Two developers code collaboratively as driver and navigator, regular role swaps, team tests and reviews the final code.
