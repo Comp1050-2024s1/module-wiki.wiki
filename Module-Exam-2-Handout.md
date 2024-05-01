@@ -43,19 +43,25 @@
 
 **Unit Testing (Testability):** To avoid making a "big ball of mud," make clear requirements. separation of concerns, modularity.
 
+**Unit Testing: AAA* **Arrange:** Set up the initial state, i.e: values of all relevant variables. Create test input. Define expected outcome. **Act:** Execute the unit under test. **Assert:** Verify that the output (outcome) is what you expected. Raise an error if it did not.
+
+**Regression Testing: At a glance** **Produce:** re-runs tests that have already passed after modifications or updates. Performed manually or with the help of automated testing tools. **Rationale:** Make sure we do not break functionality which was previously working. Ensure that changes do not have unintended consequences. Helps catch and fix defects early on in the development cycle. If a new functionality has been added, a modification or removal, or a change to other components/systems, a regression test should be run.
+
+**Regression Testing: What to test:** Previously executed functional tests. Integration tests to check components still work together. Performance tests to verify that it has not been degraded. Security tests that no vulnerabilities have been introduced. Usability. User acceptance tests.
+
 **Cyclomatic Complexity:** Based on a control-flow graph to determine how complex code is.
 
 **Coverage:** How well the test suit covers the system. It's common to measure the percentage of code executed by tests: statement, branching. Coverage ranges from 70-90% for unit tests and 30-50% for system tests. 
 
 **Refactoring:** Fowler's def: A change was made to the internal structure of the software to make it easier to understand and cheaper to modify without changing its observable behaviour. 
-  Beck def: A change to the system that leaves its behaviour unchanged, but enhances some nonfunctional qualities- simplicity, flexibility, understandability, and performance. 
+  Beck def: A change to the system that leaves its behaviour unchanged, but enhances some non-functional qualities- simplicity, flexibility, understandability, and performance. 
 
 **Fowler's Two Hats:** Adding functions: add new capabilities, add new tests, and get the test working. Refactoring: does not add new features, does not add tests, or restructure code. 
 
 **TDD Cycle:** Write a failing test, write minimum code, run all tests, and refactor the code.
 
-**Mode View Controller:** An architecture pattern that distinguishes between models: encapsulates the data and provides methods to manipulate it.View: Displays the model/data to the user. Controller: Interface between model and user, receives user input, and sends it to the model to update the data. 
-**Software Components:** A software component is a modular, reusable and replaceable part of a system.They are designed to: Encapsulate its implementation, Expose only an interface, Be independent.
+**Mode View Controller:** An architecture pattern that distinguishes between models: encapsulates the data and provides methods to manipulate it. View: Displays the model/data to the user. Controller: Interface between model and user, receives user input, and sends it to the model to update the data. 
+**Software Components:** A software component is a modular, reusable and replaceable part of a system. They are designed to: Encapsulate its implementation, Expose only an interface, Be independent.
 
 **Classes:** A class bundles attributes (i.e. variables) and methods (functions) to update those attributes. A class encapsulates data (variables) and functions (methods). A well-designed class provides/defines an interface. Objects are instances of a class that can function independently.
 
