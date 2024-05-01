@@ -35,5 +35,5 @@
   - **Expected Outcome:** Desired software behaviour.
   - **Actual Outcome:** Observed results during testing.
 
-Definition of Done: criteria to determine whether a task is actually completed. The criteria should be generic, i.e. applicable to new tasks/issues
+**Definition of Done:** criteria to determine whether a task is actually completed. The criteria should be generic, i.e. applicable to new tasks/issues
 
