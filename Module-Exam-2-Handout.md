@@ -12,7 +12,7 @@
 
 **Testing Technology: Verification and Validation:** Commonly uses the V-model, applicable across various SDLC models. Tests derive from requirements at different stages, with testing at each level.
 
-**Testing Terminology: Testing Levels-** **Unit Testing:** Isolates and tests individual functions or methods. **Integration Testing:** Verifies that individual modules, which function correctly in isolation, do not malfunction when combined into larger subsystems. **System Testing:** Ensures all functional and non-functional requirements are met. **Acceptance Testing:** Checks if the system meets customer expectations.
+**Testing Terminology: Testing Levels-** **Unit Testing:** Isolates and tests individual functions or methods. Tests components individually. **Integration Testing:** Verifies that individual modules, which function correctly in isolation, do not malfunction when combined into larger subsystems. Test that components work together.**System Testing:** Ensures all functional and non-functional requirements are met. **Acceptance Testing:** Checks if the system meets customer expectations.
 
 **Testing Terminology: Artefacts**
 - **Test Vector:** Inputs values and parameters used during testing.
@@ -37,4 +37,5 @@
 
 Definition of Done: criteria to determine whether a task is actually completed. The criteria should be generic, i.e. applicable to new tasks/issues
 
-**Test Selection** **Equivalence Class Partition (ECP):** When all possible inputs are partitioned into equivalence classes (a small number of representative test cases are selected for each class). **Boundary Value Analysis:** Focuses on the conditions at the boundaries of each of the equivalence classes. **Fuzz Testing:** Uses random or invalid inputs to test programs. Used to find subtle bugs. 
+**Test Selection** **Equivalence Class Partition (ECP):** When all possible inputs are partitioned into equivalence classes (a small number of representative test cases are selected for each class). **Boundary Value Analysis:** Focuses on the conditions at the boundaries of each of the equivalence classes. **Fuzz Testing:** Uses random or invalid inputs to test programs. Used to find subtle bugs.
+
