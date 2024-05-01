@@ -40,7 +40,7 @@
 
 ### Testing Terminology: Testing Levels
 - **Unit Testing:** Isolates and tests individual functions or methods.
-- **Integration Testing:** Combines modules to test subsystems. Sometimes, some components do not work as a unified group.
+- **Integration Testing:** Combines modules to test subsystems. Verifies that individual modules, which function correctly in isolation, do not malfunction when combined into larger subsystems.
 - **System Testing:** Ensures all functional and non-functional requirements are met.
 - **Acceptance Testing:** Checks if the system meets customer expectations.
 
