@@ -39,4 +39,4 @@
 
 **Test Selection:** **Equivalence Class Partition (ECP):** When all possible inputs are partitioned into equivalence classes (a small number of representative test cases are selected for each class). **Boundary Value Analysis:** Focuses on the conditions at the boundaries of each of the equivalence classes. **Fuzz Testing:** Uses random or invalid inputs to test programs. Used to find subtle bugs.
 
-**Unit Testing:** To avoid making a "big ball of mud," make clear requirements. separation of concerns, modularity.
+**Unit Testing (Testability):** To avoid making a "big ball of mud," make clear requirements. separation of concerns, modularity.
