@@ -66,9 +66,3 @@
 **Software Components:** A software component is a modular, reusable and replaceable part of a system. They are designed to: Encapsulate its implementation, Expose only an interface, Be independent.
 
 **Classes:** A class bundles attributes (i.e. variables) and methods (functions) to update those attributes. A class encapsulates data (variables) and functions (methods). A well-designed class provides/defines an interface. Objects are instances of a class that can function independently.
-
-
-
-
-
-
