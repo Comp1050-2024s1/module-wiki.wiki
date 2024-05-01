@@ -31,3 +31,6 @@
 * **Test Results:** Information from previous or automated tests.
 * **Automated Code Analysis:** Identifies potential software quality issues using tools.
 * **Metrics:** Measures of code quality to pinpoint potential weaknesses.
+
+**Testing: IEEE Definition**
+“Software testing is the process of analysing a software item to detect the difference between existing and required conditions (that is, bugs) and to evaluate the features of the software item.”
