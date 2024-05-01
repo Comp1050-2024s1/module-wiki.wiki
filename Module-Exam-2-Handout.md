@@ -34,3 +34,37 @@
 
 **Testing: IEEE Definition**
 “Software testing is the process of analysing a software item to detect the difference between existing and required conditions (that is, bugs) and to evaluate the features of the software item.”
+
+### Testing Technology: Verification and Validation
+- Commonly uses the V-model, applicable across various SDLC models.
+- Tests derive from requirements at different stages, with testing at each level.
+
+### Testing Terminology: Testing Levels
+- **Unit Testing:** Isolates and tests individual functions or methods.
+- **Integration Testing:** Combines modules to test subsystems.
+- **System Testing:** Ensures all functional and non-functional requirements are met.
+- **Acceptance Testing:** Checks if the system meets customer expectations.
+
+### Testing Terminology: Artefacts
+- **Test Vector:** Inputs used during testing.
+- **Test Case:** Conditions, inputs, expected outputs, and steps.
+- **Test Result:** Outcome indicating pass or fail.
+- **Test Environment:** Conditions under which testing occurs.
+- **Test Suite:** Collection of related test cases.
+
+### Test Strategies: Input Selection
+- Consider desired and unusual behaviors: Boundary cases, special values (zero), unusual order of interactions, varying constants, different array sizes, and thorough code execution.
+- Identify small glitches alongside obvious errors.
+
+### Testing Strategies: White Box vs. Black Box
+- **Black Box Testing:** Unknown internal structure; tests based on requirements using common scenarios and failures.
+- **White Box Testing:** Known internal structure; includes all black box strategies plus testing specific components and known failure modes.
+
+### Testing: Common Process & Test Case Format
+- **Test Case Components:**
+  - **Test ID:** Unique identifier.
+  - **Test Objective:** Purpose of the test.
+  - **Test Environment/Conditions:** Prerequisites for testing.
+  - **Test Steps:** Detailed procedure including test data.
+  - **Expected Outcome:** Desired software behavior.
+  - **Actual Outcome:** Observed results during testing.
