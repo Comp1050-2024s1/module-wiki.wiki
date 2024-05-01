@@ -1,4 +1,4 @@
-**Debugging:** Three methods - Hand tracing (manually looking through the code line by line). Using print statements and/or drawing to-be-removed assets to reveal the code's behaviour. Using a debugger, such as AI.
+**Debugging:** Three methods - Hand tracing. Using print statements and/or drawing to-be-removed assets to reveal the code's behaviour. Using a debugger, such as AI.
 
 **Types of Code Review:**
 * **Peer Review:** Code marked for review, reviewed by a peer, feedback shared, author revises, final approval. 
