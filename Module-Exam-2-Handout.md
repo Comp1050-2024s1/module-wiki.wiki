@@ -51,7 +51,7 @@
 
 **Regression Testing: What to test:** Previously executed functional tests. Integration tests to check components still work together. Performance tests to verify that it has not been degraded. Security tests that no vulnerabilities have been introduced. Usability. User acceptance tests.
 
-**Cyclomatic Complexity:** Based on a control-flow graph to determine how complex code is. CC = E - N + 2 (E = edges, N = nodes)
+**Cyclomatic Complexity:** Based on a control-flow graph to determine how complex code is. CC = E - N + 2 (E = edges, N = nodes) 110 acceptable, 1120 moderate, 21 complex.
 
 **Coverage:** How well the test suit covers the system. It's common to measure the percentage of code executed by tests: statement, branching. Coverage ranges from 70-90% for unit tests and 30-50% for system tests. 
 
