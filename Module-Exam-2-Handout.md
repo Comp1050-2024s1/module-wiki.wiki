@@ -35,5 +35,6 @@
   - **Expected Outcome:** Desired software behaviour.
   - **Actual Outcome:** Observed results during testing.
 
-**Definition of Done:** criteria to determine whether a task is actually completed. The criteria should be generic, i.e. applicable to new tasks/issues
+Definition of Done: criteria to determine whether a task is actually completed. The criteria should be generic, i.e. applicable to new tasks/issues
 
+**Test Selection** **Equivalence Class Partition (ECP):** When all possible inputs are partitioned into equivalence classes (a small number of representative test cases are selected for each class). **Boundary Value Analysis:** Focuses on the conditions at the boundaries of each of the equivalence classes. **Fuzz Testing:** Uses random or invalid inputs to test programs. Used to find subtle bugs. 
