@@ -18,8 +18,7 @@
 
 **Testing Technology: Verification and Validation:** Commonly uses the V-model, applicable across various SDLC models. Tests derive from requirements at different stages, with testing at each level.
 
-**Testing Terminology: Testing Levels-**
-**Unit Testing:** Isolates and tests individual functions or methods. **Integration Testing:** Verifies that individual modules, which function correctly in isolation, do not malfunction when combined into larger subsystems. **System Testing:** Ensures all functional and non-functional requirements are met. **Acceptance Testing:** Checks if the system meets customer expectations.
+**Testing Terminology: Testing Levels** **Unit Testing:** Isolates and tests individual functions or methods. **Integration Testing:** Verifies that individual modules, which function correctly in isolation, do not malfunction when combined into larger subsystems. **System Testing:** Ensures all functional and non-functional requirements are met. **Acceptance Testing:** Checks if the system meets customer expectations.
 
 **Testing Terminology: Artefacts**
 - **Test Vector:** Inputs values and parameters used during testing.
