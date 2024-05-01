@@ -45,7 +45,7 @@
 - **Acceptance Testing:** Checks if the system meets customer expectations.
 
 ### Testing Terminology: Artefacts
-- **Test Vector:** Inputs used during testing.
+- **Test Vector:** Inputs values and parameters used during testing.
 - **Test Case:** Conditions, inputs, expected outputs, and steps.
 - **Test Result:** Outcome indicating pass or fail.
 - **Test Environment:** Conditions under which testing occurs.
