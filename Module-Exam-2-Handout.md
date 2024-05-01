@@ -52,7 +52,7 @@
 - **Test Suite:** Collection of related test cases.
 
 ### Test Strategies: Input Selection
-- Consider desired and unusual behaviors: Boundary cases, special values (zero), unusual order of interactions, varying constants, different array sizes, and thorough code execution.
+- Consider desired and unusual behaviours: Boundary cases, special values (zero), unusual order of interactions, varying constants, different array sizes, and thorough code execution.
 - Identify small glitches alongside obvious errors.
 
 ### Testing Strategies: White Box vs. Black Box
@@ -65,5 +65,6 @@
   - **Test Objective:** Purpose of the test.
   - **Test Environment/Conditions:** Prerequisites for testing.
   - **Test Steps:** Detailed procedure including test data.
-  - **Expected Outcome:** Desired software behavior.
+  - **Expected Outcome:** Desired software behaviour.
   - **Actual Outcome:** Observed results during testing.
+
