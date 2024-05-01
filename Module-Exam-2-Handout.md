@@ -18,4 +18,3 @@
 * Tasteful names that make logical sense.
 * Good use of comments.
 * Produces the desired outcome.
-
